@@ -70,7 +70,7 @@ public class pengguna extends javax.swing.JFrame {
 
         jPanel1.setBackground(new java.awt.Color(204, 255, 153));
 
-        jLabel1.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        jLabel1.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         jLabel1.setText("Data Pengguna");
 
         jLabel2.setText("Nama Lengkap");
@@ -207,6 +207,7 @@ public class pengguna extends javax.swing.JFrame {
 
             JOptionPane.showMessageDialog(null, "Penyimpanan Data Berhasil!");
             jButton4ActionPerformed(evt);
+            tampilkanData();
         } catch (Exception e) {
             JOptionPane.showMessageDialog(this, "Gagal Menyimpan Data: " + e.getMessage());
         }
